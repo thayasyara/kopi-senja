@@ -1,0 +1,195 @@
+/* =========================================================
+   Kopi Senja - penyesuaian identitas di atas tema Agency.
+   Berkas ini dimuat SETELAH css/styles.css agar dapat menimpa gaya bawaan.
+   ========================================================= */
+:root {
+    --ks-espresso: #3b2214;   /* cokelat tua: teks utama, footer */
+    --ks-roast:    #6b3f22;   /* cokelat sedang */
+    --ks-caramel:  #c8843c;   /* warna aksen/tombol */
+    --ks-caramel-dark: #a96a2a;
+    --ks-crema:    #f6ede0;   /* latar section selang-seling */
+    --ks-cream:    #fff7ea;   /* teks pada latar gelap */
+    --ks-font-judul: "DM Serif Display", Georgia, "Times New Roman", serif;
+    --ks-font-isi: "Karla", system-ui, -apple-system, "Segoe UI", Roboto, sans-serif;
+}
+
+body {
+    font-family: var(--ks-font-isi);
+    color: var(--ks-espresso);
+    background-color: #fffdf9;
+}
+h1, h2, h3, h4, h5, h6,
+.section-heading, .masthead-heading, .navbar-brand .brand-text {
+    font-family: var(--ks-font-judul);
+    font-weight: 400;
+    letter-spacing: .2px;
+}
+.text-muted { color: #7a6455 !important; }
+
+/* ---------- Tombol ---------- */
+.btn-primary {
+    --bs-btn-bg: var(--ks-caramel);
+    --bs-btn-border-color: var(--ks-caramel);
+    --bs-btn-hover-bg: var(--ks-caramel-dark);
+    --bs-btn-hover-border-color: var(--ks-caramel-dark);
+    --bs-btn-active-bg: var(--ks-caramel-dark);
+    --bs-btn-active-border-color: var(--ks-caramel-dark);
+    --bs-btn-disabled-bg: var(--ks-caramel);
+    --bs-btn-disabled-border-color: var(--ks-caramel);
+    background-color: var(--ks-caramel);
+    border-color: var(--ks-caramel);
+    color: #fff;
+    font-family: var(--ks-font-isi);
+    font-weight: 700;
+}
+.btn-primary:hover, .btn-primary:focus, .btn-primary:active {
+    background-color: var(--ks-caramel-dark) !important;
+    border-color: var(--ks-caramel-dark) !important;
+    color: #fff !important;
+}
+.btn-xl {
+    font-family: var(--ks-font-isi);
+    font-weight: 700;
+    letter-spacing: .5px;
+    text-transform: uppercase;
+}
+
+/* ---------- Navbar ---------- */
+#mainNav { background-color: transparent; transition: background-color .25s ease; }
+#mainNav.navbar-shrink { background-color: var(--ks-espresso); }
+#mainNav .navbar-brand img { height: 2.4rem; width: auto; margin-right: .6rem; }
+#mainNav .navbar-brand .brand-text { font-size: 1.6rem; color: var(--ks-caramel); }
+#mainNav .navbar-nav .nav-item .nav-link { font-family: var(--ks-font-isi); font-weight: 700; color: var(--ks-cream); }
+#mainNav .navbar-nav .nav-item .nav-link:hover,
+#mainNav .navbar-nav .nav-item .nav-link.active { color: var(--ks-caramel); }
+#mainNav .navbar-toggler { background-color: var(--ks-caramel); border: 0; color: #fff; }
+#mainNav .dropdown-menu { background-color: var(--ks-espresso); border: 0; border-radius: .5rem; }
+#mainNav .dropdown-item { color: var(--ks-cream); font-weight: 500; }
+#mainNav .dropdown-item:hover, #mainNav .dropdown-item:focus { background-color: var(--ks-caramel); color: #fff; }
+@media (max-width: 991.98px) {
+    #mainNav { background-color: var(--ks-espresso); }
+    #mainNav .dropdown-menu { background-color: rgba(255, 255, 255, .06); }
+}
+
+/* ---------- Jumbotron (masthead) ---------- */
+header.masthead {
+    min-height: 100vh;
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    text-align: center;
+    padding: 8rem 0 5rem;
+    color: #fff;
+    background-image:
+        linear-gradient(rgba(34, 18, 10, .55), rgba(34, 18, 10, .55)),
+        url("../assets/img/header-bg.jpg");
+    background-repeat: no-repeat;
+    background-position: center center;
+    background-size: cover;
+}
+header.masthead .masthead-subheading {
+    font-family: var(--ks-font-isi);
+    font-size: 1.5rem;
+    font-style: italic;
+    color: #f3d6a8;
+    margin-bottom: .5rem;
+}
+header.masthead .masthead-heading {
+    font-size: 3.2rem;
+    line-height: 1.1;
+    margin-bottom: 2rem;
+    text-shadow: 0 2px 12px rgba(0, 0, 0, .45);
+}
+@media (min-width: 768px) {
+    header.masthead .masthead-subheading { font-size: 2rem; }
+    header.masthead .masthead-heading { font-size: 5rem; }
+}
+
+/* ---------- Section ---------- */
+.page-section { padding: 6rem 0; }
+.page-section h2.section-heading { font-size: 2.5rem; color: var(--ks-espresso); margin-top: 0; margin-bottom: 1rem; }
+.page-section h3.section-subheading { font-family: var(--ks-font-isi); font-size: 1.1rem; font-style: italic; text-transform: none; margin-bottom: 3.5rem; }
+.bg-crema { background-color: var(--ks-crema); }
+
+/* ---------- Tentang Kami ---------- */
+.info-card {
+    background: #fff;
+    border: 1px solid #ead9c2;
+    border-left: 5px solid var(--ks-caramel);
+    border-radius: .75rem;
+    padding: 1.25rem 1.5rem;
+    box-shadow: 0 4px 14px rgba(59, 34, 20, .06);
+}
+.info-card h4 { font-size: 1.3rem; margin-bottom: .75rem; }
+.info-card h4 i { color: var(--ks-caramel); }
+.jam-buka td { padding: .25rem 0; background: transparent; }
+.map-wrap { height: 100%; min-height: 380px; border-radius: .75rem; overflow: hidden; border: 1px solid #ead9c2; box-shadow: 0 4px 14px rgba(59, 34, 20, .08); }
+.map-wrap iframe { width: 100%; height: 100%; min-height: 380px; border: 0; display: block; }
+
+/* ---------- Formulir ---------- */
+.order-form {
+    background: #fff;
+    border: 1px solid #ead9c2;
+    border-radius: .9rem;
+    padding: 2rem;
+    box-shadow: 0 8px 24px rgba(59, 34, 20, .08);
+}
+.order-form .form-label { font-weight: 700; }
+.order-form .form-control, .order-form .form-select {
+    border-color: #dcc7aa;
+    padding: .7rem .9rem;
+    height: auto;
+}
+.order-form .form-control:focus, .order-form .form-select:focus {
+    border-color: var(--ks-caramel);
+    box-shadow: 0 0 0 .2rem rgba(200, 132, 60, .25);
+}
+
+/* ---------- Paket Stall ---------- */
+.paket-card {
+    position: relative;
+    background: #fff;
+    border: 1px solid #ead9c2;
+    border-radius: .9rem;
+    padding: 2rem 1.75rem;
+    text-align: center;
+    display: flex;
+    flex-direction: column;
+    box-shadow: 0 4px 14px rgba(59, 34, 20, .06);
+}
+.paket-card.paket-utama { border: 2px solid var(--ks-caramel); box-shadow: 0 10px 28px rgba(200, 132, 60, .25); }
+.paket-badge {
+    position: absolute; top: -.85rem; left: 50%; transform: translateX(-50%);
+    background: var(--ks-caramel); color: #fff; font-size: .8rem; font-weight: 700;
+    padding: .25rem .9rem; border-radius: 999px; white-space: nowrap;
+}
+.paket-card h4 { font-size: 1.5rem; margin-bottom: .5rem; }
+.paket-kapasitas { color: var(--ks-roast); font-weight: 700; }
+.paket-list { list-style: none; padding: 0; margin: 1rem 0; text-align: left; flex-grow: 1; }
+.paket-list li { padding: .4rem 0 .4rem 1.6rem; position: relative; border-bottom: 1px dashed #ead9c2; }
+.paket-list li::before { content: "\2615"; position: absolute; left: 0; color: var(--ks-caramel); }
+.paket-harga { font-family: var(--ks-font-judul); font-size: 2rem; color: var(--ks-espresso); margin-bottom: 1rem; }
+
+/* ---------- Daftar Menu ---------- */
+.menu-card {
+    border: 1px solid #ead9c2;
+    border-radius: .9rem;
+    overflow: hidden;
+    transition: transform .2s ease, box-shadow .2s ease;
+    box-shadow: 0 4px 14px rgba(59, 34, 20, .06);
+}
+.menu-card:hover { transform: translateY(-4px); box-shadow: 0 10px 24px rgba(59, 34, 20, .14); }
+.menu-card .card-img-top { aspect-ratio: 4 / 3; object-fit: cover; }
+.menu-card .card-title { font-size: 1.3rem; }
+.menu-price { font-family: var(--ks-font-judul); font-size: 1.35rem; color: var(--ks-caramel-dark); }
+
+/* ---------- Footer ---------- */
+footer.footer { background-color: var(--ks-espresso); color: var(--ks-cream); text-align: left; padding: 4rem 0 2rem; }
+footer.footer .footer-title { font-family: var(--ks-font-judul); font-size: 1.4rem; color: var(--ks-caramel); margin-bottom: 1rem; }
+footer.footer a { color: var(--ks-cream); text-decoration: none; }
+footer.footer a:hover { color: var(--ks-caramel); }
+footer.footer i { color: var(--ks-caramel); }
+footer.footer hr { border-color: rgba(255, 247, 234, .25); opacity: 1; }
+footer.footer .btn-social { background-color: var(--ks-roast); border: 0; color: #fff; height: 2.5rem; width: 2.5rem; border-radius: 100%; padding: 0; line-height: 2.5rem; text-align: center; }
+footer.footer .btn-social i { color: #fff; }
+footer.footer .btn-social:hover { background-color: var(--ks-caramel); }
